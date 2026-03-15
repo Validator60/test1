@@ -1,0 +1,16 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group android:scaleX="0.6" android:scaleY="0.6" android:translateX="21.6" android:translateY="21.6">
+        <!-- Kalkan -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M54,12.5 C54,12.5 90,20 90,45 L90,67.5 C90,82.5 54,100 54,100 C54,100 18,82.5 18,67.5 L18,45 C18,20 54,12.5 54,12.5 Z" />
+        <!-- Yargıç Tokmağı -->
+        <path
+            android:fillColor="#0D1B2A"
+            android:pathData="M60.75,41.25 L60.75,60.75 L54,67.5 L47.25,60.75 L47.25,41.25 Z M63,33.75 L45,33.75 L45,39.375 L63,39.375 Z" />
+    </group>
+</vector>

@@ -1,0 +1,14 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+    <!-- Arka Plan Yuvarlağı -->
+    <path
+        android:fillColor="#1976D2"
+        android:pathData="M50,10 A40,40 0 1,1 49.9,10 Z" />
+    <!-- 'E' Harfi Tasarımı -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M35,35 L65,35 L65,42 L43,42 L43,47 L60,47 L60,53 L43,53 L43,58 L65,58 L65,65 L35,65 Z" />
+</vector>
